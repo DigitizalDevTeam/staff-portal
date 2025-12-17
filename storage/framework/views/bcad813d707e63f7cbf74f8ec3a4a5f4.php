@@ -1,0 +1,1 @@
+<?php /**PATH C:\xampp\htdocs\new_staff_portal\resources\views/components/application-logo.blade.php ENDPATH**/ ?>
